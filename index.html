@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mopia de adviento</title>
+<!-- Mopia de adviento se mudó a https://mopiadeadviento.netlify.app. Esta página solo lleva ahí,
+     pasando lo que ya estaba guardado en este navegador para que no se pierda lo abierto. -->
+<script>
+(function () {
+  var N = "https://mopiadeadviento.netlify.app";
+  var p = location.pathname.replace(/^\/mopia-de-adviento/, "") || "/";
+  var a = (p.match(/^\/(\d{4})\//) || [])[1];
+  if (!a) { a = "2026"; p = "/2026/"; }
+  var h = "";
+  try { var e = localStorage.getItem("adviento-sofi-" + a); if (e) h = "#estado=" + encodeURIComponent(e); } catch (_) {}
+  location.replace(N + p + location.search + h);
+})();
+</script>
+</head>
+<body><p><a href="https://mopiadeadviento.netlify.app/2026/">Mopia de adviento</a></p></body>
+</html>
